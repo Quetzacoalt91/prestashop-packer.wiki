@@ -1,5 +1,3 @@
-# Docker
-
 ## LAMP Environment
 
 The following repositories have been used:
