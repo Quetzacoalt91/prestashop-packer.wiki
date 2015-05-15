@@ -8,4 +8,15 @@ In order to generate the templates and sending them to your personal Azure porta
 
 ## Create the Azure storage
 
+## Get your subscription name
+
+When you generate your templates, your are using resources from the Azure Platform.
+In consequence, you need to specify which account will be debited during the process.
+
+* Go to portal.azure.com
+* Open the **billing** tab
+* Choose an account. On the following example, the only available account is "Pass Azure":
+
+
+
 ## Prepare your Packer configuration
