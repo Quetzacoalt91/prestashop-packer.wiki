@@ -16,7 +16,8 @@ In consequence, you need to specify which account will be debited during the pro
 * Go to portal.azure.com
 * Open the **billing** tab
 * Choose an account. On the following example, the only available account is "Pass Azure":
-
+[[images/billing-tab.png]]
+* Keep this account name in mind, we will need it on the next step !
 
 
 ## Prepare your Packer configuration
