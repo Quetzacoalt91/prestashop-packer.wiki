@@ -22,3 +22,17 @@ In consequence, you need to specify which account will be debited during the pro
 
 
 ## Prepare your Packer configuration
+Now it's time to prepare your Packer configuration in order to generate the Azure template.
+Open the packer template you want to build. At the top of the file, you will find the *variables* part to fulfill:
+
+```json
+"variables": {
+	"azure_sn": "",
+	"azure_ps": "",
+	"azure_sa": ""
+}
+```
+
+* **azure_sn** is the subscription name. In this example, it will be "Pass Azure"
+* **azure_ps** is the path to the `.publishsettings` file you previously downloaded
+* **azure_sa** is the storage account name you created to store your template images
