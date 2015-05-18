@@ -2,7 +2,7 @@ In order to generate the templates and sending them to your personal Azure porta
 
 ## Download certificate
 
-* Click on the following link: https://windows.azure.com/download/publishprofile.aspx
+* Click on the following link: https://manage.windowsazure.com/publishsettings/
 * Sign in with the account which is responsible of the PrestaShop templates on the Azure Marketplace
 * Save the file `.publishsettings` on your computer
 
