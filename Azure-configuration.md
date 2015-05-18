@@ -69,5 +69,5 @@ Open the packer template you want to build. At the top of the file, you will fin
 
 * **azure_sn** is the subscription name. In this example, it will be "Pass Azure"
 * **azure_ps** is the path to the `.publishsettings` file you previously downloaded
-* **azure_sa** is the storage account name created to store your template images
-* **azure_sac** is the container selected in the storage your wrote for the previous variable 
+* **azure_sa** is the storage account name created to store your template images (here "prestashopimages")
+* **azure_sac** is the container selected in the storage your wrote for the previous variable (here "builddev")
